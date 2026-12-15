@@ -1,0 +1,13 @@
+{
+  "regression_logistique": {
+    "roc_auc": 0.7873,
+    "pr_auc": 0.6322,
+    "f1_seuil_0.5": 0.6195
+  },
+  "gradient_boosting": {
+    "roc_auc": 0.7545,
+    "pr_auc": 0.5907,
+    "f1_seuil_0.5": 0.4811
+  },
+  "taux_depart_test": 0.3144
+}
